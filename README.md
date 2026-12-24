@@ -7,10 +7,9 @@ I'm a Multimedia Design student specializing in **Frontend Development**.
 I enjoy combining code, design and digital experiences to create modern and user-friendly websites.  
 I have a particular interest in **frontend development, e-commerce and digital design**.
 
-3rd-semester Multimedia Design student  
-Specializing in Frontend Development  
-Currently learning JavaScript, React & Next.js 
-Looking for a frontend internship for my 4th semester  
+4rd-semester Multimedia Design student  
+Specializing in Frontend Development (JavaScript, React & Next.js)
+Will be joining OMHU as an influencer marketing intern for my internship on 4th semester  
 
 ---
 
