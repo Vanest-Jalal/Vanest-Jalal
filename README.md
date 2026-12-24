@@ -9,6 +9,7 @@ I have a particular interest in **frontend development, e-commerce and digital d
 
 4rd-semester Multimedia Design student  
 Specializing in Frontend Development (JavaScript, React & Next.js)
+
 Will be joining OMHU as an influencer marketing intern for my internship on 4th semester  
 
 ---
