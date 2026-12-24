@@ -21,10 +21,6 @@ Will be joining OMHU as an influencer marketing intern for my internship on 4th 
 ![Static Badge](https://img.shields.io/badge/HTML5-orange?style=for-the-badge)
 ![Static Badge](https://img.shields.io/badge/CSS-blue?style=for-the-badge)
 ![Static Badge](https://img.shields.io/badge/Javascript-yellow?style=for-the-badge)
-
-
-# Currently Learning
-
 ![Static Badge](https://img.shields.io/badge/React-lightblue?style=for-the-badge)
 ![Static Badge](https://img.shields.io/badge/Next.js-red?style=for-the-badge)
 
@@ -48,29 +44,13 @@ Will be joining OMHU as an influencer marketing intern for my internship on 4th 
 
 # About Me
 
-During my studies, I've worked with HTML, CSS, JavaScript, WordPress, Figma and Adobe Creative Cloud.
+During my studies, I've worked with HTML, CSS, JavaScript, Next.js, React, WordPress, Figma and Adobe Creative Cloud.
 
-Alongside my studies, I work in the e-commerce department at **Cecilie Bahnsen**, where I've gained experience with Shopify and insight into how a fashion brand works with digital commerce.
+Alongside my studies, I've worked in the e-commerce department at **Cecilie Bahnsen**, where I've gained experience with Shopify and insight into how a fashion brand works with digital commerce. I hope to develop my skills further in my internship at **OMHU** this 4th semester.
 
 My background in both design and frontend development allows me to think about both the visual experience and the technical implementation.
 
 ---
-
-# Currently
-
-- Improving my JavaScript skills
-- Learning React
-- Learning Next.js
-- Building frontend projects
-- Developing responsive and user-friendly websites
-- Expanding my GitHub portfolio
-- Looking for a frontend internship
-
----
-
-# Featured Projects
-
-I'm currently building my portfolio and adding projects from my studies.
 
 
 
