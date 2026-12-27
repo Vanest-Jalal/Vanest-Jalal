@@ -1,22 +1,20 @@
-# Hi, I'm Vanest Jalal
+# Hi, I'm Vanest Jalal 👋
 
-# Frontend Developer Student | Multimedia Designer
+### Frontend Development & Multimedia Design
 
-I'm a Multimedia Design student specializing in **Frontend Development**.
+I'm a fourth-semester Multimedia Design student specializing in **Frontend Development** at EK – Copenhagen Business Academy.
 
-I enjoy combining code, design and digital experiences to create modern and user-friendly websites.  
-I have a particular interest in **frontend development, e-commerce and digital design**.
+I enjoy combining design, technology and creativity to build modern, responsive and user-friendly digital experiences.
 
-4rd-semester Multimedia Design student  
-Specializing in Frontend Development (JavaScript, React & Next.js)
+My interests include **frontend development, e-commerce, digital design and digital marketing**.
 
-Will be joining OMHU as an influencer marketing intern for my internship on 4th semester  
+In January 2027, I'll be joining **OMHU CPH** as an Influencer Marketing Intern.
 
 ---
 
-# Skills & Technologies
+## Skills & Technologies
 
-## Frontend
+### Frontend
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
@@ -25,41 +23,53 @@ Will be joining OMHU as an influencer marketing intern for my internship on 4th 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
+### Frontend Libraries
 
+![Motion](https://img.shields.io/badge/Motion-FFF42B?style=for-the-badge&logo=framer&logoColor=black)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white)
+![Sonner](https://img.shields.io/badge/Sonner-000000?style=for-the-badge)
+![React Spinners](https://img.shields.io/badge/React_Spinners-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-# Design
+### Design
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge)
+![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge)
+![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge)
 
-# Tools & Platforms
+### Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Static Badge](https://img.shields.io/badge/WordPress-blue?style=for-the-badge)
-
-
----
-
-# About Me
-
-During my studies, I've worked with HTML, CSS, JavaScript, Next.js, React, WordPress, Figma and Adobe Creative Cloud.
-
-Alongside my studies, I've worked in the e-commerce department at **Cecilie Bahnsen**, where I've gained experience with Shopify and insight into how a fashion brand works with digital commerce. I hope to develop my skills further in my internship at **OMHU** this 4th semester.
-
-My background in both design and frontend development allows me to think about both the visual experience and the technical implementation.
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
 ---
 
+## About Me
 
+I'm passionate about the intersection of design, technology and business.
 
-# Let's Connect 💌
+My experience in the e-commerce department at **Cecilie Bahnsen** has given me insight into how fashion brands operate digitally and commercially. I'll be building on this experience through my upcoming internship in influencer marketing at **OMHU CPH**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Vanest--Jalal-181717?style=for-the-badge&logo=github)](https://github.com/Vanest-Jalal)
+Alongside my studies, I work as a student assistant at my academy's study café, helping other Multimedia Design students develop their frontend skills.
 
-www.linkedin.com/in/vanest-jalal-523a792a5
+I'm also the founder of **ROJ Atelier**, my own fashion brand, where I express my Kurdish heritage through fashion, creativity and digital storytelling.
 
+Through organic content creation, I've achieved:
 
+- **700K+ views** on an Instagram Reel
+- **100K+ views** on a TikTok video
+
+Running ROJ Atelier has given me hands-on experience in branding, social media marketing, content creation and e-commerce.
+
+I enjoy learning new technologies, exploring creative ideas and turning concepts into meaningful digital experiences.
+
+---
+
+## Let's Connect 💌
+
+[![GitHub](https://img.shields.io/badge/GitHub-Vanest--Jalal-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vanest-Jalal)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vanest_Jalal-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/vanest-jalal-523a792a5/)
